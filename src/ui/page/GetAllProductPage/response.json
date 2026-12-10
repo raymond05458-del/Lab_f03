@@ -1,0 +1,30 @@
+[
+  {
+    "pid": 1,
+    "name": "無線藍牙降噪耳機",
+    "imageUrl": "https://img.pikbest.com/templates/20241117/-22aerosound-2000-wireless-earphones-advertisement-design-22_11099825.jpg!sw800",
+    "price": 598.00,
+    "hasStock": true
+  },
+  {
+    "pid": 2,
+    "name": "多功能智能運動手錶",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT06vrsPvrW3idjjz677-KNH-qISspNLiAWOlbClvza6w&s",
+    "price": 1299.50,
+    "hasStock": true
+  },
+  {
+    "pid": 3,
+    "name": "輕便防風防水登山外套",
+    "imageUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTh4hT8uM3zR7Wo6e3Zm14EhznrfbWyXQpJc5nTsldY-NQq6tI1M4_UTkBN&s=10",
+    "price": 780.00,
+    "hasStock": true
+  },
+  {
+    "pid": 4,
+    "name": "陶瓷手調咖啡杯套裝",
+    "imageUrl": "https://ekaceramic.com/wp-content/uploads/2025/02/15-oz-ceramic-coffee-cup-with-handle-4-1024x1024.jpg",
+    "price": 188.50,
+    "hasStock": true
+  }
+]

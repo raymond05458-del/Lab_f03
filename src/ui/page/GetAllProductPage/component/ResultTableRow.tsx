@@ -1,11 +1,20 @@
-export default function ResultTableRow(){
+import type {GetAllProductDto} from "../../../../data/product/product.type.ts";
+
+interface Props{
+    getAllProductDto: GetAllProductDto
+}
+
+export default function ResultTableRow({getAllProductDto}:Props){
     return(
         <tr>
-            <td>1</td>
-            <td>無線藍牙降噪耳機</td>
-            <td><img src = "https://img.pikbest.com/templates/20241117/-22aerosound-2000-wireless-earphones-advertisement-design-22_11099825.jpg!sw800" height={120} alt = "bluetooth earphone"/> </td>
-            <td>598</td>
-            <td>have stock</td>
+            <td>{getAllProductDto.pid}</td>
+            <td>{getAllProductDto.name}</td>
+            <td><img
+                src = {getAllProductDto.imageUrl}
+                height = {120}/></td>
+            <td>{getAllProductDto.price.toLocaleString()}</td>
+            <td>{getAllProductDto.hasStock?"have stock" : "No stock"}</td>
+
         </tr>
 
     )

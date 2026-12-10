@@ -1,10 +1,15 @@
 import ResultTableRow from "./ResultTableRow.tsx";
 import {Table} from "react-bootstrap";
+import type {GetAllProductDto} from "../../../../data/product/product.type.ts";
 
-export default function ResultTable() {
+interface Props{
+    getAllProductDtoList: GetAllProductDto[]
+}
+
+export default function ResultTable({getAllProductDtoList}: Props) {
 
     return (
-        <Table striped bordered hover>
+        <Table striped bordered hover className = "align-middle">
             <thead>
             <tr>
                 <th>Pid</th>
@@ -16,8 +21,10 @@ export default function ResultTable() {
             </thead>
             <tbody>
             {
-                Array.from({length:10}).map(()=>(
-                    <ResultTableRow/>
+                getAllProductDtoList.map((getAllProductDto)=>(
+                    <ResultTableRow
+                    key = {getAllProductDto.pid}
+                    getAllProductDto = {getAllProductDto} />
                 ))
             }
             </tbody>
